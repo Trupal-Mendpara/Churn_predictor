@@ -1,0 +1,22 @@
+# Python environment and cache
+__pycache__/
+.venv/
+env/
+venv/
+*.pyc
+
+# MLflow tracking data
+mlruns/
+
+# Large model artifacts (optional - keep if you need to deploy it directly)
+# churn_model.pkl
+
+# Data files
+data/Churn_Modelling.csv
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
