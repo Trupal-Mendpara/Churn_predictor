@@ -19,20 +19,29 @@ A machine learning application that predicts whether a bank customer is likely t
 ├── churn_model.pkl     # Final serialized model pipeline
 ├── pyproject.toml      # UV dependency configuration
 └── requirements.txt    # Standard dependency list
+```
 
-## This project uses uv for fast, reliable Python package management.
+## Getting Started
 
-# 1. Setup & Installation
+This project uses **uv** for fast, reliable Python package management.
+
+### 1. Setup & Installation
 Clone the repository and synchronize the virtual environment:
+```bash
 uv sync
+```
 
-# 2. Train the Model
+### 2. Train the Model
 Run the training script to process data, log to MLflow, and generate the model artifact:
+```bash
 uv run python train.py
+```
 
-# 3. Launch the Web App
+### 3. Launch the Web App
 Start the Streamlit dashboard to perform real-time predictions:
+```bash
 uv run streamlit run app.py
+```
 
 ## 🛠 Tech Stack
 
